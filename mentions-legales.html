@@ -6284,9 +6284,9 @@
 <nav class="erp-hd__nav" aria-label="Navigation principale">
         <span class="erp-hd__ink" aria-hidden="true"></span>
         <ul class="erp-hd__links" role="list"><li>
-              <a class="erp-hd__link" href="./#cadrage" data-spy="cadrage" >Le cadrage</a>
+              <a class="erp-hd__link" href="./#cadrage" data-spy="cadrage approche" >Le cadrage</a>
             </li><li>
-              <a class="erp-hd__link" href="./#modules" data-spy="modules" >Modules</a>
+              <a class="erp-hd__link" href="./#modules" data-spy="modules planning comparatif" >Modules</a>
             </li><li>
               <a class="erp-hd__link" href="./#methode" data-spy="methode" >Méthode</a>
             </li><li>
@@ -6443,8 +6443,9 @@
       if (!nav || !nav.matches(':hover')) ink(a);
     };
     const spy = () => {
+      /* data-spy peut lister plusieurs sections : le lien reste actif sur toutes */
       const targets = links
-        .map((a) => [a.dataset.spy ? document.getElementById(a.dataset.spy) : null, a])
+        .flatMap((a) => (a.dataset.spy || '').split(/\s+/).filter(Boolean).map((id) => [document.getElementById(id), a]))
         .filter(([el]) => el);
       if (!targets.length || !('IntersectionObserver' in window)) return;
       const seen = new Set();
@@ -6968,47 +6969,13 @@ rgb(var(--color-border-rgb) / 1.0); --border-radius: 0px;
   
 >
   <span class="footer-utilities__text">
-    &copy; 2026
-    <a href="./" title="">Post-ERP</a></span>
+    Copyright &copy; <a href="https://314software.com/" target="_blank" rel="noopener">3.14 Software</a> - Tous droits réservés.</span>
 </div>
 
-  <anchored-popover-component
-    data-hover-triggered="true"
-  >
-    <button
-      class="policy-list-trigger button-unstyled"
-      popovertarget="terms-policies-popover"
-      popovertargetaction="toggle"
-      ref="trigger"
-      style="
-        
---font-size: 0.75rem;      --font-weight: ;--font-family: ;    --text-transform: none;    --text-wrap: pretty;          --line-height: var(--line-height--body-);        --letter-spacing: var(--letter-spacing--body-);
-        
-      "
-      
-    >
-      Conditions générales et politiques
-    </button>
-    <div
-      class="terms-policies-popover color-custom-popover"
-      id="terms-policies-popover"
-      popover="auto"
-      ref="popover"
-    >
-      <ul
-        class="
-          policy_list list-unstyled
-          custom-typography
-          custom-font-size
-        "
-      ><li>
-              <a
-                href="politique-de-confidentialite.html"
-                class="footer-utilities__text"
-              >Politique de confidentialité</a>
-            </li></ul>
-    </div>
-  </anchored-popover-component>
+  <nav class="footer-utilities__policies" aria-label="Informations légales" style="display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; font-size: 0.75rem;">
+    <a href="mentions-legales.html" class="footer-utilities__text" style="font-size: inherit;">Mentions légales</a>
+    <a href="politique-de-confidentialite.html" class="footer-utilities__text" style="font-size: inherit;">Politique de confidentialité</a>
+  </nav>
 
   </div>
 </div>

@@ -5,7 +5,6 @@
   dir="ltr"
 >
   <head>
-<script>window.Shopify = window.Shopify || { designMode: false, locale: 'fr', country: 'FR', currency: { active: 'EUR', rate: '1.0' }, routes: { root: './' } };</script>
 
 <meta charset="utf-8">
 <base href="/">
@@ -130,7 +129,7 @@
     },
   };
 </script>
-<style data-shopify>
+<style>
 @font-face {
   font-family: Inter;
   font-weight: 400;
@@ -655,7 +654,7 @@
   }
 </style>
 
-  <style data-shopify>
+  <style>
     .color-custom-popover,
     .color-custom-popover .text-block {
       /* Background */
@@ -695,7 +694,7 @@
     }
   </style>
 
-  <style data-shopify>
+  <style>
     .color-custom-drawer,
     .color-custom-drawer .text-block {
       /* Background */
@@ -735,7 +734,7 @@
     }
   </style>
 
-  <style data-shopify>
+  <style>
     .color-custom-badge-sale,
     .color-custom-badge-sale .text-block {
       /* Background */
@@ -775,7 +774,7 @@
     }
   </style>
 
-  <style data-shopify>
+  <style>
     .color-custom-badge-sold-out,
     .color-custom-badge-sold-out .text-block {
       /* Background */
@@ -815,7 +814,7 @@
     }
   </style>
 
-<style data-shopify>
+<style>
 @font-face {
   font-family: "Playfair Display";
   font-weight: 400;
@@ -5761,8 +5760,7 @@
     const arm = (root) => {
       if (root.dataset.typeReady) return;
       root.dataset.typeReady = '1';
-      const designMode = window.Shopify && window.Shopify.designMode;
-      if (reduce || designMode || !('IntersectionObserver' in window)) return;
+      if (reduce || !('IntersectionObserver' in window)) return;
       const chars = build(root);
       if (!chars || !chars.length) return;
       chars[0].classList.add('is-caret-pre');
@@ -5785,7 +5783,7 @@
   })();
 </script>
 
-<style data-shopify>
+<style>
   /* Palette colors */
   :root {
     --color-background: #F2F2F1;
@@ -5859,11 +5857,9 @@
   }
 </style>
 
-    <meta id="shopify-digital-wallet" name="shopify-digital-wallet" content="/104579039561/digital_wallets/dialog">
 
 <link rel="stylesheet" href="assets/theme/compiled-styles.css">
 
-<meta name="shopify-y" content="16bd926a-f249-4949-979a-0cd6e1ba7b3d" data-expiration="1827254547000"><meta name="shopify-s" content="fae92e87-ca97-4a04-a2ca-45c42dce27a0" data-expiration="1795765130000"><meta name="request-id" content="57fd2f4d-1432-499c-ba24-594bae3b79a3-1795763493"        >
 </head>
 <body class="page-width-narrow card-hover-effect-none">
 <a
@@ -5875,7 +5871,7 @@
 <div class="page-wrapper">
       <div id="header-group">
         <!-- BEGIN sections: header-group -->
-<div id="shopify-section-sections--28981037662537__erp_header" class="shopify-section shopify-section-group-header-group erp-hd-section">
+<div id="section-erp_header" class="site-section site-section-group-header-group erp-hd-section">
 <style>
   :root {
     --erp-hd-h: 64px;
@@ -5897,10 +5893,10 @@
     height: var(--erp-hd-space);
     pointer-events: none;
   }
-  body:has(#MainContent > .shopify-section:first-child .erp-hero--dark) .erp-hd-section {
+  body:has(#MainContent > .site-section:first-child .erp-hero--dark) .erp-hd-section {
     margin-bottom: calc(-1 * var(--erp-hd-space));
   }
-  #MainContent > .shopify-section:first-child .erp-hero--dark {
+  #MainContent > .site-section:first-child .erp-hero--dark {
     padding-top: calc(var(--erp-hd-space) + clamp(2rem, 1.2rem + 3vw, 4.25rem));
   }
 
@@ -6607,7 +6603,7 @@
           const headerSection = document.querySelector('#header-group .header-section');
           if (!headerSection || !header?.hasAttribute('transparent')) return;
 
-          const hasImmediateSection = headerSection.nextElementSibling?.classList.contains('shopify-section');
+          const hasImmediateSection = headerSection.nextElementSibling?.classList.contains('site-section');
           if (!hasImmediateSection) {
             document.body.style.setProperty('--transparent-header-offset-boolean', '1');
           }
@@ -6622,9 +6618,9 @@
         data-product-transition="false"
         data-template="page"
       >
-        <div id="shopify-section-template--28981037400393__main" class="shopify-section section-wrapper">
+        <div id="section-main" class="site-section section-wrapper">
 
-  <style data-shopify>
+  <style>
     .color-custom-template--28981037400393__main,
     .color-custom-template--28981037400393__main .text-block {
       /* Background */
@@ -6692,7 +6688,7 @@
     <h1>Page introuvable</h1>
   </div>
 
-<div id="shopify-block-AYWlhM2Y2QnlCWmhiT__page-content" class="shopify-block rte">
+<div id="block-page-content" class="site-block rte">
 
 <div
   class="page-content"
@@ -6715,9 +6711,9 @@
 
       <footer>
         <!-- BEGIN sections: footer-group -->
-<div id="shopify-section-sections--28981037629769__footer_m9NzUG" class="shopify-section shopify-section-group-footer-group section-wrapper">
+<div id="section-footer_m9NzUG" class="site-section site-section-group-footer-group section-wrapper">
 
-  <style data-shopify>
+  <style>
     .color-custom-sections--28981037629769__footer_m9NzUG,
     .color-custom-sections--28981037629769__footer_m9NzUG .text-block {
       /* Background */
@@ -6903,9 +6899,9 @@ rgb(var(--color-border-rgb) / 1.0); --border-radius: 0px;
   </div>
 </div>
 
-</div><div id="shopify-section-sections--28981037629769__footer_utilities_jLGE8U" class="shopify-section shopify-section-group-footer-group footer-utilities">
+</div><div id="section-footer_utilities_jLGE8U" class="site-section site-section-group-footer-group footer-utilities">
 
-  <style data-shopify>
+  <style>
     .color-custom-sections--28981037629769__footer_utilities_jLGE8U,
     .color-custom-sections--28981037629769__footer_utilities_jLGE8U .text-block {
       /* Background */

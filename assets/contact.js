@@ -1,5 +1,5 @@
 /*
- * Formulaire de contact statique (remplace l'envoi Shopify).
+ * Formulaire de contact statique.
  * Sans serveur, le formulaire ouvre la messagerie du visiteur avec un e-mail pré-rempli.
  * L'adresse de destination se règle dans contact.html : attribut data-mailto du <form>.
  */

@@ -21,5 +21,6 @@
 ## Améliorations
 
 - [ ] **Formulaire sans client mail** : le `mailto:` ne fonctionne pas pour un visiteur sans messagerie configurée ; envisager un service de formulaire (Formspree, Web3Forms…) ou un petit backend. Dans ce cas, ajouter le sous-traitant à la politique de confidentialité.
-- [ ] **Poids du CSS** : `assets/theme/compiled-styles.css` (400 Ko) est la feuille complète du thème Horizon, dont la majorité sert à la boutique ; à élaguer.
+- [x] **Poids du CSS** : `assets/theme/compiled-styles.css` élagué de 404 Ko à 18 Ko et `base.css` de 36 Ko à 20 Ko (règles sans élément correspondant sur les 5 pages retirées, styles calculés identiques avant/après).
+- [ ] **Styles en ligne** : chaque page embarque encore ~150 Ko de `<style>` hérités du thème (variables, schémas de couleurs) ; à élaguer ou mutualiser dans une feuille commune.
 - [ ] **Scripts du thème** : `assets/theme/*.js` ne servent qu'au pied de page (accordéon, infobulle des politiques) ; à remplacer par du HTML/CSS simple.

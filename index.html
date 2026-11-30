@@ -5,7 +5,6 @@
   dir="ltr"
 >
   <head>
-<script>window.Shopify = window.Shopify || { designMode: false, locale: 'fr', country: 'FR', currency: { active: 'EUR', rate: '1.0' }, routes: { root: './' } };</script>
 
 <meta charset="utf-8">
 <meta
@@ -124,7 +123,7 @@
     },
   };
 </script>
-<style data-shopify>
+<style>
 @font-face {
   font-family: Inter;
   font-weight: 400;
@@ -649,7 +648,7 @@
   }
 </style>
 
-  <style data-shopify>
+  <style>
     .color-custom-popover,
     .color-custom-popover .text-block {
       /* Background */
@@ -689,7 +688,7 @@
     }
   </style>
 
-  <style data-shopify>
+  <style>
     .color-custom-drawer,
     .color-custom-drawer .text-block {
       /* Background */
@@ -729,7 +728,7 @@
     }
   </style>
 
-  <style data-shopify>
+  <style>
     .color-custom-badge-sale,
     .color-custom-badge-sale .text-block {
       /* Background */
@@ -769,7 +768,7 @@
     }
   </style>
 
-  <style data-shopify>
+  <style>
     .color-custom-badge-sold-out,
     .color-custom-badge-sold-out .text-block {
       /* Background */
@@ -809,7 +808,7 @@
     }
   </style>
 
-<style data-shopify>
+<style>
 @font-face {
   font-family: "Playfair Display";
   font-weight: 400;
@@ -5755,8 +5754,7 @@
     const arm = (root) => {
       if (root.dataset.typeReady) return;
       root.dataset.typeReady = '1';
-      const designMode = window.Shopify && window.Shopify.designMode;
-      if (reduce || designMode || !('IntersectionObserver' in window)) return;
+      if (reduce || !('IntersectionObserver' in window)) return;
       const chars = build(root);
       if (!chars || !chars.length) return;
       chars[0].classList.add('is-caret-pre');
@@ -5779,7 +5777,7 @@
   })();
 </script>
 
-<style data-shopify>
+<style>
   /* Palette colors */
   :root {
     --color-background: #F2F2F1;
@@ -5853,11 +5851,9 @@
   }
 </style>
 
-    <meta id="shopify-digital-wallet" name="shopify-digital-wallet" content="/104579039561/digital_wallets/dialog">
 
 <link rel="stylesheet" href="assets/theme/compiled-styles.css">
 
-<meta name="shopify-y" content="16bd926a-f249-4949-979a-0cd6e1ba7b3d" data-expiration="1827254547000"><meta name="shopify-s" content="fae92e87-ca97-4a04-a2ca-45c42dce27a0" data-expiration="1795765130000"><meta name="request-id" content="daac2e7c-ffa5-4d15-a5fc-c93ce7010a8a-1795763493"        >
 </head>
 <body class="page-width-narrow card-hover-effect-none">
 <a
@@ -5869,7 +5865,7 @@
 <div class="page-wrapper">
       <div id="header-group">
         <!-- BEGIN sections: header-group -->
-<div id="shopify-section-sections--28981037662537__erp_header" class="shopify-section shopify-section-group-header-group erp-hd-section">
+<div id="section-erp_header" class="site-section site-section-group-header-group erp-hd-section">
 <style>
   :root {
     --erp-hd-h: 64px;
@@ -5891,10 +5887,10 @@
     height: var(--erp-hd-space);
     pointer-events: none;
   }
-  body:has(#MainContent > .shopify-section:first-child .erp-hero--dark) .erp-hd-section {
+  body:has(#MainContent > .site-section:first-child .erp-hero--dark) .erp-hd-section {
     margin-bottom: calc(-1 * var(--erp-hd-space));
   }
-  #MainContent > .shopify-section:first-child .erp-hero--dark {
+  #MainContent > .site-section:first-child .erp-hero--dark {
     padding-top: calc(var(--erp-hd-space) + clamp(2rem, 1.2rem + 3vw, 4.25rem));
   }
 
@@ -6601,7 +6597,7 @@
           const headerSection = document.querySelector('#header-group .header-section');
           if (!headerSection || !header?.hasAttribute('transparent')) return;
 
-          const hasImmediateSection = headerSection.nextElementSibling?.classList.contains('shopify-section');
+          const hasImmediateSection = headerSection.nextElementSibling?.classList.contains('site-section');
           if (!hasImmediateSection) {
             document.body.style.setProperty('--transparent-header-offset-boolean', '1');
           }
@@ -6616,7 +6612,7 @@
         data-product-transition="false"
         data-template="index"
       >
-        <div id="shopify-section-template--28981037236553__erp_show" class="shopify-section">
+        <div id="section-erp_show" class="site-section">
 <section
   class="erp erp-hero erp-hero--dark erp-show"
   
@@ -6815,7 +6811,7 @@ if (!N) return;
 this.ready = true;
 const copy = (s) => {
 const c = s.cloneNode(true);
-c.removeAttribute('data-shopify-editor-block');
+c.removeAttribute('data-site-editor-block');
 c.dataset.clone = '';
 c.querySelectorAll('img').forEach((i) => { i.loading = 'lazy'; i.removeAttribute('fetchpriority'); });
 return c;
@@ -6887,7 +6883,7 @@ if (e.target === this.track && e.propertyName === 'transform') this.wrap();
 new IntersectionObserver(([en]) => { this.visible = en.isIntersecting; this.run(); }, { threshold: 0.2 }).observe(this.view);
 new ResizeObserver(() => this.place(false)).observe(this.view);
 document.addEventListener('visibilitychange', () => this.run());
-document.addEventListener('shopify:block:select', (e) => {
+document.addEventListener('site:block:select', (e) => {
 const k = this.real.findIndex((s) => s === e.target || s.contains(e.target));
 if (k >= 0) { this.play(false); this.to(this.near(k)); }
 });
@@ -7000,7 +6996,7 @@ this.dlg.showModal();
 }
 </script>
 
-</div><div id="shopify-section-template--28981037236553__erp_problems" class="shopify-section">
+</div><div id="section-erp_problems" class="site-section">
 <section
   class="erp erp-pb "
   
@@ -7164,7 +7160,7 @@ Progiciel</span><h3 class="erp-h3">Un progiciel qui impose sa logique</h3><p cla
   </div>
 </section>
 
-</div><div id="shopify-section-template--28981037236553__erp_expertise" class="shopify-section">
+</div><div id="section-erp_expertise" class="site-section">
 <section
   class="erp erp-xp erp-invert"
   
@@ -7311,7 +7307,7 @@ Un seul outil · aucune ressaisie</span>
           <ul class="erp-xp__chips" role="list"><li>Négoce et import</li><li>Distribution B2B</li><li>Diagnostic immobilier</li></ul><p class="erp-xp__note"><strong>Double compétence infrastructure et développement</strong> : nous concevons l'outil et nous maîtrisons l'environnement où il tourne.</p></div></div>
 </section>
 
-</div><div id="shopify-section-template--28981037236553__erp_benefits" class="shopify-section">
+</div><div id="section-erp_benefits" class="site-section">
 <section
   class="erp erp-bf "
   
@@ -7420,7 +7416,7 @@ Contrôlés</span></li>
         </li></ul></div>
 </section>
 
-</div><div id="shopify-section-template--28981037236553__erp_modules" class="shopify-section">
+</div><div id="section-erp_modules" class="site-section">
 <section
   class="erp "
   
@@ -7441,7 +7437,7 @@ Accès mobile pour le terrain</li></ul></li><li class="erp-module" ><span class=
   </div>
 </section>
 
-</div><div id="shopify-section-template--28981037236553__erp_planning" class="shopify-section">
+</div><div id="section-erp_planning" class="site-section">
 <section
   class="erp erp-planning "
   
@@ -7524,7 +7520,7 @@ téléphone</span> le matin pour savoir qui va où.</p><p class="erp-type__p erp
       </div></div>
 </section>
 
-</div><div id="shopify-section-template--28981037236553__erp_compare" class="shopify-section">
+</div><div id="section-erp_compare" class="site-section">
 <section
   class="erp "
   
@@ -7580,7 +7576,7 @@ téléphone</span> le matin pour savoir qui va où.</p><p class="erp-type__p erp
   </div>
 </section>
 
-</div><div id="shopify-section-template--28981037236553__erp_steps" class="shopify-section">
+</div><div id="section-erp_steps" class="site-section">
 <section
   class="erp "
   
@@ -7663,7 +7659,7 @@ téléphone</span> le matin pour savoir qui va où.</p><p class="erp-type__p erp
   </div>
 </section>
 
-</div><div id="shopify-section-template--28981037236553__erp_data" class="shopify-section">
+</div><div id="section-erp_data" class="site-section">
 <section
   class="erp erp-dt "
   
@@ -7758,7 +7754,7 @@ Tout exporter</b></div>
 <span>Une question précise sur la sécurité ou le RGPD ? Posez-la dès le premier échange : la réponse fait partie du cadrage.</span></p></div>
 </section>
 
-</div><div id="shopify-section-template--28981037236553__erp_faq" class="shopify-section">
+</div><div id="section-erp_faq" class="site-section">
 <section
   class="erp "
   
@@ -7816,7 +7812,7 @@ Tout exporter</b></div>
         </details></div>
   </div>
 </section>
-</div><div id="shopify-section-template--28981037236553__erp_cta" class="shopify-section">
+</div><div id="section-erp_cta" class="site-section">
 <section
   class="erp "
   
@@ -7841,9 +7837,9 @@ Tout exporter</b></div>
 
       <footer>
         <!-- BEGIN sections: footer-group -->
-<div id="shopify-section-sections--28981037629769__footer_m9NzUG" class="shopify-section shopify-section-group-footer-group section-wrapper">
+<div id="section-footer_m9NzUG" class="site-section site-section-group-footer-group section-wrapper">
 
-  <style data-shopify>
+  <style>
     .color-custom-sections--28981037629769__footer_m9NzUG,
     .color-custom-sections--28981037629769__footer_m9NzUG .text-block {
       /* Background */
@@ -8029,9 +8025,9 @@ rgb(var(--color-border-rgb) / 1.0); --border-radius: 0px;
   </div>
 </div>
 
-</div><div id="shopify-section-sections--28981037629769__footer_utilities_jLGE8U" class="shopify-section shopify-section-group-footer-group footer-utilities">
+</div><div id="section-footer_utilities_jLGE8U" class="site-section site-section-group-footer-group footer-utilities">
 
-  <style data-shopify>
+  <style>
     .color-custom-sections--28981037629769__footer_utilities_jLGE8U,
     .color-custom-sections--28981037629769__footer_utilities_jLGE8U .text-block {
       /* Background */

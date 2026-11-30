@@ -1,17 +1,14 @@
-# Site « ERP sur mesure » — version statique
+# Site « ERP sur mesure »
 
-Copie statique de la maquette Shopify (thème Horizon + sections `erp-*`), sans aucune dépendance à Shopify.
+Site statique publié sur [post-erp.fr](https://post-erp.fr/), sans dépendance ni étape de build.
 
 - `index.html`, `contact.html`, `mentions-legales.html`, `politique-de-confidentialite.html`, `404.html`
-- `assets/` : polices, images, CSS et les quelques scripts du thème encore utilisés
+- `assets/` : polices, images, CSS et scripts
 - `.nojekyll` : GitHub Pages sert les fichiers tels quels
 
-## Publier sur GitHub Pages
+## Publication
 
-1. Créer un dépôt GitHub et y pousser le contenu de ce dossier (à la racine, branche `main`).
-2. Dans le dépôt : Settings → Pages → Source « Deploy from a branch », branche `main`, dossier `/ (root)`.
-
-Le site est publié sur le domaine personnalisé `post-erp.fr` (fichier `CNAME`).
+Le site est servi par GitHub Pages depuis la racine de la branche `main` (Settings → Pages → « Deploy from a branch »), sur le domaine personnalisé `post-erp.fr` (fichier `CNAME`). Tout push sur `main` est mis en ligne.
 
 ## Réglages utiles
 
